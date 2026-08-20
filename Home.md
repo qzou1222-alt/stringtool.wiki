@@ -32,7 +32,7 @@ Warning: Deprecated not mean cannot use or removed, just won't add features and 
 If nobody use these deprecated objects, they will be removed at the next major version.
 
 ## Release History
-### v0.1.0
-### v0.2.0
-### v0.3.0
-### v0.4.0
+### [[v0.1.0]]
+### [[v0.2.0]]
+### [[v0.3.0]]
+### [[v0.4.0]]
