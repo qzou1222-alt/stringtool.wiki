@@ -17,6 +17,8 @@ MIT
 - [Issues](https://github.com/qzou1222-alt/stringtool/issues)
 - [Pull Requests](https://github.com/qzou1222-alt/stringtool/pulls)
 - [Traffics](https://github.com/qzou1222-alt/stringtool/graphs/traffic)
+- [[FAQ]]
+- [[Quick Start]]
 
 If you like this project, please give us a star!
 
