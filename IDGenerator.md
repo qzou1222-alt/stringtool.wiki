@@ -42,7 +42,9 @@ static func to_nozero_id(id) -> String
 
 Removes the ID's left zero and returns the new string.
 
-### generate_global_id ⚠️experimental
+### generate_global_id 
+
+⚠️experimental
 
 ```gdscript
 static func generate_global_id(length = 10, ignore_leading_zeros = true) -> String
