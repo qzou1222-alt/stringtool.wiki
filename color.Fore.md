@@ -72,7 +72,22 @@ static func to_white(string, auto_reset = true) -> String
 
 Convert a string to white. See [WHITE](#WHITE).
 
+### reset
+
+```gdscript
+static func reset() -> void
+```
+
+Print the constant RESET to reset the color. See [RESET](#RESET).
+
 ## Constants
 
 - ### RED
-- ### RED
+- ### GREEN
+- ### BLACK
+- ### YELLOW
+- ### BLUE
+- ### MAGENTA
+- ### CYAN
+- ### WHITE
+- ### RESET
