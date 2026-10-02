@@ -24,7 +24,7 @@ If you like this project, please give us a star!
 
 ## DEPRECATED OBJECTS
 - [[Markdown]] -\> [[MarkdownDocument]]
-- [[MarkdownViewer.bind_string()]] -\> [[MarkdownViewer.store_string()]]
+- [**Markdown.bind_string()**](Markdown#bind_string) -\> [**MarkdownDocument.store_string()**](MarkdownDocument#store_string)
 - [[MarkdownViewer.bind_md()]] -\> [[MarkdownViewer.store_md()]]
 - ~`MarkdownViewer.md`~
 - ~`MarkdownViewer.label`~
