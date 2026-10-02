@@ -4,7 +4,7 @@ A class for generating random IDs.
 
 ## Warning
 
-IDGenerator extends UnInstantiable, so calling IDGenerator.new() will produce an error.
+IDGenerator extends UnInstantiable, so calling [[IDGenerator]].new() will produce an error.
 
 ## Inherit
 
